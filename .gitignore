@@ -1,1 +1,4 @@
 build
+a.out
+*.o
+*.a
